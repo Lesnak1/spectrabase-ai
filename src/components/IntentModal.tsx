@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { useAccount, useSendTransaction } from 'wagmi';
 import { useAppSettings } from './WalletProvider';
 import { recordQuestCompletion } from '@/lib/sparks-store';
+import { BASE_BUILDER_ENCODED_SUFFIX } from '@/lib/constants';
 import confetti from 'canvas-confetti';
 import { 
   Zap, 
@@ -35,7 +36,10 @@ export function IntentModal() {
 
     try {
       const valWei = intentToExecute.valueWei ? BigInt(intentToExecute.valueWei) : BigInt(0);
-      const dataPayload = (intentToExecute.calldata || '0x') as `0x${string}`;
+      const rawData = intentToExecute.calldata || '0x';
+      // Append Base Builder Attribution Suffix
+      const suffix = BASE_BUILDER_ENCODED_SUFFIX.slice(2);
+      const dataPayload = (rawData === '0x' ? `0x${suffix}` : `${rawData}${suffix}`) as `0x${string}`;
 
       const hash = await sendTransactionAsync({
         to: intentToExecute.targetContract as `0x${string}`,

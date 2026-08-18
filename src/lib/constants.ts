@@ -206,3 +206,8 @@ export const DEFAULT_QUESTS = [
     routeTarget: 'sparks',
   },
 ] as const;
+
+// Official Base Builder Attribution
+export const BASE_BUILDER_CODE = 'bc_6vmrquxn';
+export const BASE_BUILDER_ENCODED_SUFFIX = '0x62635f36766d727175786e0b0080218021802180218021802180218021' as `0x${string}`;
+
