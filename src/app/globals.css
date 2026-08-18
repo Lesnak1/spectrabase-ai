@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 15, 23, 42;
+  --bg-gradient: radial-gradient(circle at 50% 0%, #dbeafe 0%, #f1f5f9 50%, #ffffff 100%);
+}
+
+html.dark {
+  --foreground-rgb: 255, 255, 255;
+  --bg-gradient: radial-gradient(circle at 50% 0%, #002b80 0%, #04060a 60%);
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: var(--bg-gradient);
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  overflow-x: hidden;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* Glass Panels */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 82, 255, 0.14);
+  box-shadow: 0 10px 30px rgba(0, 82, 255, 0.06);
+  color: #0f172a;
+}
+
+html.dark .glass-panel {
+  background: rgba(11, 15, 25, 0.78);
+  border: 1px solid rgba(0, 82, 255, 0.22);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+  color: #f8fafc;
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(255, 255, 255, 0.98);
+  border-color: rgba(0, 82, 255, 0.35);
+  box-shadow: 0 14px 40px rgba(0, 82, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+html.dark .glass-panel-hover:hover {
+  background: rgba(17, 23, 38, 0.92);
+  border-color: rgba(0, 245, 255, 0.4);
+  box-shadow: 0 12px 40px rgba(0, 82, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Glass Inputs */
+.glass-input {
+  background: #ffffff;
+  border: 1px solid rgba(0, 82, 255, 0.2);
+  color: #0f172a;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+html.dark .glass-input {
+  background: rgba(7, 10, 18, 0.88);
+  border: 1px solid rgba(0, 82, 255, 0.28);
+  color: #ffffff;
+}
+
+.glass-input:focus {
+  outline: none;
+  border-color: #0052FF;
+  box-shadow: 0 0 15px rgba(0, 82, 255, 0.25);
+}
+
+/* Chat Bubbles */
+.chat-bubble-assistant {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid rgba(0, 82, 255, 0.16);
+  box-shadow: 0 4px 20px rgba(0, 82, 255, 0.06);
+}
+
+html.dark .chat-bubble-assistant {
+  background: rgba(11, 15, 25, 0.85);
+  color: #f1f5f9;
+  border: 1px solid rgba(0, 82, 255, 0.25);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.chat-bubble-user {
+  background: linear-gradient(135deg, #0052FF, #0038B8);
+  color: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 82, 255, 0.3);
+}
+
+/* Text Gradients */
+.text-gradient-base {
+  background: linear-gradient(135deg, #0052FF 0%, #0099FF 50%, #8B5CF6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+html.dark .text-gradient-base {
+  background: linear-gradient(135deg, #00F5FF 0%, #0052FF 50%, #8B5CF6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #D97706 0%, #F59E0B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+html.dark .text-gradient-gold {
+  background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 82, 255, 0.05);
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: rgba(7, 10, 18, 0.3);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 82, 255, 0.3);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 82, 255, 0.6);
+}

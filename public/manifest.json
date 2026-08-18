@@ -1,0 +1,17 @@
+{
+  "name": "SpectraBase AI — Autonomous Base OS",
+  "short_name": "SpectraBase",
+  "description": "Autonomous onchain intelligence, security sentinel, Basename hub, and Sparks rewards on Base L2.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#04060A",
+  "theme_color": "#0052FF",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
