@@ -62,7 +62,6 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
       <head>
-        <meta name="base:app_id" content="6a8422f76ea1f57fed333713" />
         <meta name="darkreader-lock" content="true" />
         <meta name="color-scheme" content="dark light" />
       </head>
