@@ -50,6 +50,7 @@ export const metadata: Metadata = {
     'fc:frame:button:1': 'Launch SpectraBase AI',
     'fc:frame:button:1:action': 'link',
     'fc:frame:button:1:target': APP_URL,
+    'base:app_id': '6a8422f76ea1f57fed333713',
   },
 };
 
