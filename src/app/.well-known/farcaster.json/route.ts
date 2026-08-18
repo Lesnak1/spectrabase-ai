@@ -21,7 +21,17 @@ export async function GET() {
       buttonTitle: 'Launch SpectraBase AI',
       splashImageUrl: `${appUrl}/splash.png`,
       splashBackgroundColor: '#04060A',
-      webhookUrl: `${appUrl}/api/webhook`
+      webhookUrl: `${appUrl}/api/webhook`,
+      subtitle: 'Autonomous Onchain Intelligence & Security OS on Base',
+      description: 'The autonomous AI Co-Pilot, real-time bytecode honeypot auditor, DEX liquidity radar, 3D Basename cards, and dual-sided Sparks reward engine built exclusively for Base L2 by Leknax.',
+      primaryCategory: 'tools',
+      tags: ['base', 'ai', 'security', 'defi', 'rewards', 'deepseek'],
+      heroImageUrl: `${appUrl}/og-image.png`,
+      tagline: 'Autonomous Onchain Intelligence Powered by DeepSeek V4 Pro',
+      ogTitle: 'SpectraBase AI — Base Autonomous Intelligence OS',
+      ogDescription: 'Live EVM bytecode security sentinel, DexScreener liquidity radar, 3D Basename cards, and viral Sparks referral protocol on Base.',
+      ogImageUrl: `${appUrl}/og-image.png`,
+      castShareUrl: `${appUrl}`
     }
   };
 
